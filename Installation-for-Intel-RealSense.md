@@ -76,9 +76,7 @@ librealsense2-dbg | Debug symbols for developers  | librealsense2
 **Note** The packages include binaries and configuration files only.
 Use the github repository to obtain the source code.
 
-# Installing Realsense software on ODROID
-
-# Realsense SDK
+# Realsense SDK on ODROID
 - Open a terminal window in Odroid and execute the following commands in order.
 ```
 cd ~
@@ -102,7 +100,7 @@ cd build
 cmake ../ -DBUILD_EXAMPLES=true -DBUILD_GRAPHICAL_EXAMPLES=false
 sudo make uninstall && make clean && make && sudo make install
 ```
-# Realsense-ROS
+# Realsense-ROS 
 - *ddynamic_reconfigure* (dependency) (may be optional. directly try realsense-ros first)
 ```
 cd ~/catkin_ws/src
