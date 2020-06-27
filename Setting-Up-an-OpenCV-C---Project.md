@@ -50,7 +50,8 @@ Note: Terminal is a tab on the Top-bar of VS Code
 				"-lopencv_features2d", 
 				"-lopencv_imgproc", 
 				"-lopencv_flann", 
-				"-lopencv_core"
+				"-lopencv_core",
+				"-lrealsense2"
 			],
 			"options": {
 				"cwd": "${workspaceFolder}"
